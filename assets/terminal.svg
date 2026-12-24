@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 390" role="img" aria-label="Terminal : Gninoue Jean-Marc, licence 3 en génie logiciel à Abidjan, objectif ingénieur en développement d'IA">
+<style>
+text{font:18px ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;fill:#fff;white-space:pre}
+.p{fill:#e8ff3a} .r{fill:#9fd8ff;opacity:0;animation:a .3s forwards} .m{fill:#0e0e10;transform-box:fill-box;transform-origin:right}
+.k{fill:#2df2ff;animation:b 1s steps(2) infinite}
+@keyframes e{to{transform:scaleX(0)}} @keyframes a{to{opacity:1}} @keyframes b{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.m{display:none}.r{animation:none;opacity:1}.k{animation:none}}
+</style>
+<rect x="2" y="2" width="990" height="380" fill="#ff2d55" transform="translate(6 6)"/><rect x="2" y="2" width="990" height="380" fill="#0e0e10" stroke="#fff" stroke-width="2"/>
+<circle cx="26" cy="26" r="7" fill="#ff2d55"/><circle cx="48" cy="26" r="7" fill="#e8ff3a"/><circle cx="70" cy="26" r="7" fill="#2df2ff"/><path d="M2 50H992" stroke="#2a2a30" stroke-width="2"/>
+<g class="c"><text x="30" y="84"><tspan class="p">dev@gninoue:~$ </tspan>whoami</text><rect class="m" x="190" y="64" width="79" height="27" style="animation:e 0.30s steps(6) 0.40s forwards"/></g>
+<text class="r" x="30" y="111" style="animation-delay:0.95s">Gninoue Jean-Marc, alias OZEN. Licence 3 en génie logiciel, Abidjan.</text>
+<g class="c"><text x="30" y="146"><tspan class="p">dev@gninoue:~$ </tspan>cat objectif.txt</text><rect class="m" x="190" y="126" width="188" height="27" style="animation:e 0.80s steps(16) 1.40s forwards"/></g>
+<text class="r" x="30" y="173" style="animation-delay:2.45s">Devenir ingénieur en développement d&#x27;IA.</text>
+<g class="c"><text x="30" y="208"><tspan class="p">dev@gninoue:~$ </tspan>ls projets/ --termines</text><rect class="m" x="190" y="188" width="254" height="27" style="animation:e 1.10s steps(22) 2.90s forwards"/></g>
+<text class="r" x="30" y="235" style="animation-delay:4.25s">worldnime2d  tontina  lasespada  fond-vivant  examsecure  ...</text>
+<g class="c"><text x="30" y="270"><tspan class="p">dev@gninoue:~$ </tspan>git log --oneline -1 hackathon</text><rect class="m" x="190" y="250" width="341" height="27" style="animation:e 1.50s steps(30) 4.70s forwards"/></g>
+<text class="r" x="30" y="297" style="animation-delay:6.45s">2e place, avec l&#x27;équipe Lasespada</text>
+<g class="c"><text x="30" y="332"><tspan class="p">dev@gninoue:~$ </tspan>./prochain_niveau.sh</text><rect class="m" x="190" y="312" width="232" height="27" style="animation:e 1.00s steps(20) 6.90s forwards"/></g>
+<text class="r" x="30" y="359" style="animation-delay:8.15s">chargement...</text>
+<rect class="k" x="172" y="344" width="11" height="19"/>
+</svg>

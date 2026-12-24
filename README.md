@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://gninoue-dev.github.io/portfolio/?theme=personnel"><img src="assets/banniere.webp" alt="Dev.Gninoue, développeur full stack et futur ingénieur IA, face à Abidjan du jour à la nuit" width="100%"></a>
+  <a href="https://gninoue-dev.github.io/portfolio/"><img src="assets/banniere.webp" alt="Dev.Gninoue, développeur full stack et futur ingénieur IA, face à Abidjan du jour à la nuit" width="100%"></a>
 </p>
 
 <p align="center"><b>Je suis développeur full stack et futur ingénieur IA.</b><br>
